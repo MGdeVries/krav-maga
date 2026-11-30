@@ -12,11 +12,7 @@
       "recognition": "Niet vastgesteld als door de overheid erkende sportbond",
       "description": "De statuten beschrijven SKML als nationale centrale organisatie van Krav Maga-verenigingen, met activiteiten rond sport, jeugd, training en competitie.",
       "url": "https://kravmagafinland.com/en/skml-ry-rules/",
-      "source": "turn415141search17",
-      "address": null,
-      "location": "Niet publiekelijk vastgesteld",
-      "address_type": "Geen openbaar vestigingsadres aangetroffen",
-      "address_source": "https://kravmagafinland.com/en/join-the-federation/"
+      "source": "turn415141search17"
     },
     {
       "country": "Monaco",
@@ -27,11 +23,7 @@
       "recognition": "Erkend door de regering en het Monégasque Olympisch Comité (volgens federatie)",
       "description": "De federatie meldt oprichting in 2001 en ministeriële erkenning in 2011; Krav Maga valt onder haar disciplines.",
       "url": "https://www.fmkda.mc/reconnaissance-partenariats/",
-      "source": "turn415141search14",
-      "address": "3 chemin de la Rousse, 98000 Monaco",
-      "location": "Monaco",
-      "address_type": "Officieel opgegeven siège social / hoofdkantoor",
-      "address_source": "https://www.onad-monaco.mc/les-federations-monegasques/"
+      "source": "turn415141search14"
     },
     {
       "country": "Netherlands",
@@ -42,11 +34,7 @@
       "recognition": "Erkenning als nationale sportbond niet vastgesteld",
       "description": "De Nederlandse organisatie presenteert zich als Nederlandse tak/vertegenwoordiging van de IKMF. Dat is niet hetzelfde als een onafhankelijk erkende nationale sportbond.",
       "url": "https://ikmf.nl/over-ikmf.html",
-      "source": "turn415141search1",
-      "address": "Leiweg 5, 8341 TS Steenwijkerwold, Nederland",
-      "location": "Steenwijkerwold",
-      "address_type": "Geregistreerd vestigingsadres (KVK-bron); postadres: Postbus 186, 8330 AD Steenwijk",
-      "address_source": "https://companyinfo.nl/organisatieprofiel/activiteiten-van-overkoepelende-organen-en-samenwerkings-en-adviesorganen-op-het-gebied-van-sport/stichting-krav-maga-ikmf-nederland-steenwijkerwold-52498557-524985570000"
+      "source": "turn415141search1"
     },
     {
       "country": "United Kingdom",
@@ -57,11 +45,7 @@
       "recognition": "Erkenning als nationale sportbond niet vastgesteld",
       "description": "De organisatie presenteert zich als de officiële Britse website/tak van de internationale IKMF.",
       "url": "https://www.kravmaga-ikmf.co.uk/about-the-ikmf/",
-      "source": "turn415141search8",
-      "address": null,
-      "location": "Niet publiekelijk vastgesteld",
-      "address_type": "Geen officieel hoofdkantooradres aangetroffen; vermelde locaties zijn trainingslocaties",
-      "address_source": "https://www.kravmaga-ikmf.co.uk/"
+      "source": "turn415141search8"
     },
     {
       "country": "Switzerland",
@@ -72,11 +56,7 @@
       "recognition": "Erkenning als nationale sportbond niet vastgesteld",
       "description": "De bron beschrijft een door de IKMF aangestelde landendirecteur voor Zwitserland.",
       "url": "https://www.kravmaga.ch/en/about-us/krav-maga/",
-      "source": "turn415141search12",
-      "address": null,
-      "location": "Niet publiekelijk vastgesteld",
-      "address_type": "Geen officieel hoofdkantooradres aangetroffen; website publiceert trainingslocaties",
-      "address_source": "https://www.kravmaga-ikmf.ch/en/contact/"
+      "source": "turn415141search12"
     }
   ]
 }
