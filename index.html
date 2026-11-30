@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Krav Maga — organisaties & geschiedenis</title>
+<meta name="description" content="Een onafhankelijk, brongebaseerd overzicht van de geschiedenis en ontwikkeling van Krav Maga-organisaties wereldwijd.">
+<style>
+:root{--bg:#101820;--panel:#192631;--ink:#f2f4f3;--muted:#a9b7bf;--accent:#d8a34a;--line:#344550;--soft:#223441}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,Segoe UI,sans-serif}
+header{padding:64px max(24px,calc((100vw - 1120px)/2));background:linear-gradient(120deg,#172b38,#101820 70%);border-bottom:1px solid var(--line)}
+.eyebrow{color:var(--accent);text-transform:uppercase;letter-spacing:.16em;font-size:.75rem;font-weight:700}
+h1{font-size:clamp(2.4rem,6vw,4.7rem);line-height:1.04;max-width:850px;margin:14px 0}
+.lead{max-width:760px;color:#c4d0d5;font-size:1.15rem}
+main{max-width:1120px;margin:auto;padding:36px 24px 80px}
+nav{display:flex;gap:18px;flex-wrap:wrap;margin:0 0 34px}a{color:var(--accent)}nav a{color:var(--ink);text-decoration:none;border-bottom:1px solid var(--line);padding-bottom:4px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin:24px 0 42px}
+.stat,.card,.notice{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px}
+.stat strong{display:block;font-size:2rem;color:var(--accent)}.stat span{color:var(--muted);font-size:.9rem}
+h2{font-size:1.8rem;margin:42px 0 12px}h3{margin:0 0 6px}.muted{color:var(--muted)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:14px}
+.card{display:flex;flex-direction:column;gap:6px}.year{font-size:1.45rem;color:var(--accent);font-weight:750}.meta{font-size:.9rem;color:var(--muted)}
+.tag{display:inline-block;border:1px solid #536571;border-radius:99px;padding:2px 9px;font-size:.75rem;color:#c6d1d6;margin:4px 4px 0 0}
+.timeline{border-left:2px solid var(--accent);margin:24px 0 0 10px;padding-left:22px}.event{margin:0 0 24px;position:relative}.event:before{content:"";position:absolute;left:-29px;top:8px;width:10px;height:10px;border-radius:50%;background:var(--accent)}
+.notice{margin-top:22px;color:#d4dde1}.notice strong{color:var(--accent)}
+table{width:100%;border-collapse:collapse;margin:18px 0}td,th{text-align:left;padding:12px;border-bottom:1px solid var(--line);vertical-align:top}th{color:var(--accent)}
+footer{border-top:1px solid var(--line);padding:26px 24px;color:var(--muted);text-align:center}
+button{background:var(--accent);color:#18232b;border:0;border-radius:8px;padding:10px 14px;font-weight:700;cursor:pointer}
+@media(max-width:600px){header{padding-top:46px;padding-bottom:42px}td,th{padding:8px;font-size:.9rem}}
+</style>
+</head>
+<body>
+<header><div class="eyebrow">Onderzoeksproject · versie 0.1</div><h1>Krav Maga:<br>organisaties & geschiedenis</h1>
+<p class="lead">Een onafhankelijk, groeiend overzicht van de organisaties, oprichtingsgeschiedenis en gedocumenteerde verbanden binnen de wereldwijde Krav Maga-gemeenschap.</p></header>
+<main>
+<nav><a href="#organisaties">Organisaties</a><a href="#tijdlijn">Tijdlijn</a><a href="#verbanden">Historische verbanden</a><a href="#methode">Methode</a><a href="#bronnen">Bronnen</a><a href="https://github.com/MGdeVries/krav-maga">GitHub-repository ↗</a></nav>
+<div class="stats"><div class="stat"><strong id="count">—</strong><span>organisaties in eerste dataset</span></div><div class="stat"><strong>1978–2010</strong><span>eerste voorlopige oprichtingsjaren</span></div><div class="stat"><strong>0</strong><span>geverifieerde vergelijkbare ledentotalen</span></div></div>
+<section id="organisaties"><h2>Organisaties</h2><p class="muted">De onderstaande gegevens zijn een eerste inventarisatie. Klik op een organisatie om de bronverwijzingen en onzekerheden in de dataset te bekijken.</p><div id="orgs" class="cards"><p class="muted">Organisaties worden geladen…</p></div></section>
+<section id="tijdlijn"><h2>Voorlopige tijdlijn</h2><div id="timeline" class="timeline"></div></section>
+<section id="verbanden"><h2>Historische verbanden</h2><div id="relations" class="cards"></div><div class="notice"><strong>Belangrijk:</strong> een instructeurs- of lerarenlijn is niet automatisch een formele organisatorische afsplitsing. De dataset houdt die categorieën apart en markeert onzekerheden.</div></section>
+<section id="methode"><h2>Wat dit overzicht wel en niet zegt</h2><div class="cards">
+<div class="card"><h3>Oprichtingsjaren</h3><p class="muted">Jaren zijn voorlopig en waar bronnen verschillen worden alternatieve dateringen expliciet getoond.</p></div>
+<div class="card"><h3>Ledenaantallen</h3><p class="muted">Er zijn nog geen onderling vergelijkbare, onafhankelijk geverifieerde ledentotalen per land. Aantallen worden niet geschat of ingevuld.</p></div>
+<div class="card"><h3>Kwaliteit en reputatie</h3><p class="muted">Geen ranglijst. Een eventuele beoordeling vereist vooraf vastgelegde criteria en controleerbaar bewijs.</p></div></div></section>
+<section id="bronnen"><h2>Bronnen & transparantie</h2><p class="muted">Bronnen worden apart geregistreerd in JSON. Organisatie-eigen geschiedenispagina's zijn nuttig, maar worden waar mogelijk vergeleken met onafhankelijke academische publicaties en andere bronnen.</p><p><a href="https://github.com/MGdeVries/krav-maga/blob/main/sources/sources.json">Bekijk het bronnenregister op GitHub ↗</a> · <a href="https://github.com/MGdeVries/krav-maga/tree/main/data">Bekijk de ruwe onderzoeksdata ↗</a></p><p id="status" class="muted">Dataset laden…</p></section>
+</main><footer>Onderzoeksversie — correcties en bronverwijzingen zijn welkom via de GitHub-repository.</footer>
+<script>
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+async function init(){try{
+const [o,l,s]=await Promise.all(["data/organizations/organizations.json","data/lineage/relationships.json","sources/sources.json"].map(p=>fetch(p).then(r=>{if(!r.ok)throw Error(p+" "+r.status);return r.json()})));
+const orgs=o.organizations||[], rels=l.relationships||[], sources=s.sources||[];
+$("#count").textContent=orgs.length;
+const byId=Object.fromEntries(orgs.map(x=>[x.id,x]));
+const srcById=Object.fromEntries(sources.map(x=>[x.id,x]));
+$("#orgs").innerHTML=orgs.slice().sort((a,b)=>(a.founding_date?.year||9999)-(b.founding_date?.year||9999)).map(x=>'<article class="card"><div class="year">'+esc(x.founding_date?.year||"Onbekend")+'</div><h3>'+esc(x.name)+'</h3><div class="meta">'+esc(x.abbreviation||"")+' · '+esc(x.country_of_origin||"")+'</div><div>'+x.founders.map(esc).join(", ")+'</div><div>'+((x.founding_date?.alternatives||[]).map(y=>'<span class="tag">alternatief: '+esc(y)+'</span>').join(""))+'<span class="tag">zekerheid: '+esc(x.confidence)+'</span></div><details><summary>Onderzoeksnotitie en bronnen</summary><p class="muted">'+esc(x.notes)+'</p><ul>'+x.sources.map(id=>{const z=srcById[id];return z?'<li><a href="'+esc(z.url)+'" target="_blank" rel="noopener">'+esc(z.title||z.id)+'</a></li>':'<li>'+esc(id)+'</li>'}).join("")+'</ul></details></article>').join("");
+$("#timeline").innerHTML=orgs.slice().sort((a,b)=>(a.founding_date?.year||9999)-(b.founding_date?.year||9999)).map(x=>'<div class="event"><div class="year">'+esc(x.founding_date?.year)+'</div><strong>'+esc(x.abbreviation)+' — '+esc(x.name)+'</strong><div class="meta">'+esc(x.founders.join(", "))+'</div></div>').join("");
+$("#relations").innerHTML=rels.map(r=>'<article class="card"><h3>'+esc(byId[r.from]?.abbreviation||r.from)+' → '+esc(byId[r.to]?.abbreviation||r.to)+'</h3><div class="meta">'+esc(r.year||"jaar niet vastgesteld")+' · '+esc(r.type||r.relationship_type||"verband")+'</div><p class="muted">'+esc(r.notes||r.description||"Voorlopig verband; zie bronrecord.")+'</p></article>').join("")||'<p class="muted">Er zijn nog geen verbanden vastgelegd.</p>';
+$("#status").textContent="Data geladen uit de openbare repository · datasetversie "+o.dataset_version+" · laatst nagekeken "+o.last_reviewed+".";
+}catch(e){$("#status").textContent="De gegevens konden niet worden geladen. Controleer of de site vanaf de repository-root wordt gepubliceerd. ("+e.message+")";}}
+init();
+</script></body></html>
