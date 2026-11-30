@@ -24,6 +24,8 @@ h2{font-size:1.8rem;margin:42px 0 12px}h3{margin:0 0 6px}.muted{color:var(--mute
 .notice{margin-top:22px;color:#d4dde1}.notice strong{color:var(--accent)}
 table{width:100%;border-collapse:collapse;margin:18px 0}td,th{text-align:left;padding:12px;border-bottom:1px solid var(--line);vertical-align:top}th{color:var(--accent)}
 footer{border-top:1px solid var(--line);padding:26px 24px;color:var(--muted);text-align:center}
+.map-legend{display:flex;flex-wrap:wrap;gap:12px;margin:18px 0;color:var(--muted);font-size:.88rem}.map-legend span{display:flex;align-items:center;gap:7px}.swatch{display:inline-block;width:13px;height:13px;border-radius:3px}.recognized{background:#d8a34a}.association{background:#65b9a2}.branch{background:#739bd5}.unknown{background:#40505b}
+.map-wrap{position:relative;background:#14232d;border:1px solid var(--line);border-radius:14px;padding:12px;overflow:hidden}.map-wrap svg{width:100%;height:auto;min-height:260px;display:block}.country{fill:#344651;stroke:#182630;stroke-width:.55;cursor:default;transition:fill .15s}.country.has-data{cursor:pointer}.country.has-data:hover,.country.has-data:focus{stroke:#fff;stroke-width:1.5;outline:none;filter:brightness(1.22)}.country.recognized_sport_federation{fill:#d8a34a}.country.national_association{fill:#65b9a2}.country.national_branch{fill:#739bd5}.map-tooltip{color:#d5dfe3;padding:10px 4px 2px;font-size:.92rem;min-height:40px}.country-details{margin-top:12px}.country-details .card{max-width:760px}.country-details .card a{display:inline-block;margin-top:8px}.map-wrap .sphere{fill:#1b303c;stroke:#344550}.map-wrap .graticule{fill:none;stroke:#263c49;stroke-width:.4}
 button{background:var(--accent);color:#18232b;border:0;border-radius:8px;padding:10px 14px;font-weight:700;cursor:pointer}
 @media(max-width:600px){header{padding-top:46px;padding-bottom:42px}td,th{padding:8px;font-size:.9rem}}
 </style>
@@ -32,9 +34,17 @@ button{background:var(--accent);color:#18232b;border:0;border-radius:8px;padding
 <header><div class="eyebrow">Onderzoeksproject · versie 0.1</div><h1>Krav Maga:<br>organisaties & geschiedenis</h1>
 <p class="lead">Een onafhankelijk, groeiend overzicht van de organisaties, oprichtingsgeschiedenis en gedocumenteerde verbanden binnen de wereldwijde Krav Maga-gemeenschap.</p></header>
 <main>
-<nav><a href="#organisaties">Organisaties</a><a href="#tijdlijn">Tijdlijn</a><a href="#verbanden">Historische verbanden</a><a href="#methode">Methode</a><a href="#bronnen">Bronnen</a><a href="https://github.com/MGdeVries/krav-maga">GitHub-repository ↗</a></nav>
+<nav><a href="#wereldkaart">Wereldkaart</a><a href="#organisaties">Organisaties</a><a href="#tijdlijn">Tijdlijn</a><a href="#verbanden">Historische verbanden</a><a href="#methode">Methode</a><a href="#bronnen">Bronnen</a><a href="https://github.com/MGdeVries/krav-maga">GitHub-repository ↗</a></nav>
 <div class="stats"><div class="stat"><strong id="count">—</strong><span>organisaties in eerste dataset</span></div><div class="stat"><strong>1978–2010</strong><span>eerste voorlopige oprichtingsjaren</span></div><div class="stat"><strong>0</strong><span>geverifieerde vergelijkbare ledentotalen</span></div></div>
-<section id="organisaties"><h2>Organisaties</h2><p class="muted">De onderstaande gegevens zijn een eerste inventarisatie. Klik op een organisatie om de bronverwijzingen en onzekerheden in de dataset te bekijken.</p><div id="orgs" class="cards"><p class="muted">Organisaties worden geladen…</p></div></section>
+
+<section id="wereldkaart"><h2>Wereldkaart: nationale Krav Maga-organisaties</h2>
+<p class="muted">De kaart toont landen waarvoor een concrete nationale federatie, koepel of landentak is gedocumenteerd. Een niet-ingekleurd land is nog niet onderzocht; dat betekent nadrukkelijk niet dat er geen Krav Maga-organisatie actief is.</p>
+<div class="map-legend"><span><i class="swatch recognized"></i> Erkende sportfederatie</span><span><i class="swatch association"></i> Nationale federatie/koepel</span><span><i class="swatch branch"></i> Landentak van internationale federatie</span><span><i class="swatch unknown"></i> Nog niet onderzocht</span></div>
+<div class="map-wrap"><svg id="world-map" role="img" aria-label="Interactieve wereldkaart met nationale Krav Maga-organisaties"></svg><div id="map-tooltip" class="map-tooltip" role="status" aria-live="polite">Beweeg over een ingekleurd land voor details. Klik om de bron te openen.</div></div>
+<div id="country-details" class="country-details"><p class="muted">Selecteer een land op de kaart voor de organisatiegegevens en bron.</p></div>
+<p class="meta" id="map-status">Wereldkaart laden…</p>
+</section>
+\n<section id="organisaties"><h2>Organisaties</h2><p class="muted">De onderstaande gegevens zijn een eerste inventarisatie. Klik op een organisatie om de bronverwijzingen en onzekerheden in de dataset te bekijken.</p><div id="orgs" class="cards"><p class="muted">Organisaties worden geladen…</p></div></section>
 <section id="tijdlijn"><h2>Voorlopige tijdlijn</h2><div id="timeline" class="timeline"></div></section>
 <section id="verbanden"><h2>Historische verbanden</h2><div id="relations" class="cards"></div><div class="notice"><strong>Belangrijk:</strong> een instructeurs- of lerarenlijn is niet automatisch een formele organisatorische afsplitsing. De dataset houdt die categorieën apart en markeert onzekerheden.</div></section>
 <section id="methode"><h2>Wat dit overzicht wel en niet zegt</h2><div class="cards">
