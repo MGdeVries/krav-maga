@@ -1,0 +1,60 @@
+{
+  "dataset_version": "0.1.0",
+  "relationships": [
+    {
+      "id": "rel-ikma-bukan",
+      "from": "ikma",
+      "to": "bukan",
+      "type": "departure_and_new_organization",
+      "year": 1984,
+      "confidence": "medium",
+      "status": "reported_by_academic_source",
+      "sources": [
+        "src-schaflechner-2021"
+      ],
+      "notes": "Academic article says Yaron Lichtenstein left IKMA and formed Bukan. Do not imply that Bukan was founded by IKMA as a formal branch."
+    },
+    {
+      "id": "rel-ikma-kami",
+      "from": "ikma",
+      "to": "kami",
+      "type": "departure_and_new_organization",
+      "year": 1987,
+      "confidence": "medium",
+      "status": "reported_by_academic_source",
+      "sources": [
+        "src-schaflechner-2021"
+      ],
+      "notes": "Academic article says Eli Avikzar opened/founded KAMI after a curriculum disagreement. The exact legal/organizational nature of the split needs more evidence."
+    },
+    {
+      "id": "rel-imi-ikmf",
+      "from": "ikma",
+      "to": "ikmf",
+      "type": "new_international_federation_after_internal_division",
+      "year": 1995,
+      "confidence": "medium",
+      "status": "multiple_accounts_with_date_variation",
+      "sources": [
+        "src-ikmf-history-uk",
+        "src-ikmf-netherlands",
+        "src-schaflechner-2021"
+      ],
+      "notes": "Sources describe the creation of IKMF following division/dysfunction in the earlier association. This is not enough to assert a simple direct successor relationship; 1995/1996 dates differ."
+    },
+    {
+      "id": "rel-ikmf-kmg",
+      "from": "ikmf",
+      "to": "kmg",
+      "type": "founder_previous_leadership_affiliation",
+      "year": 2010,
+      "confidence": "medium",
+      "status": "reported_history",
+      "sources": [
+        "src-kmg-official",
+        "src-schaflechner-2021"
+      ],
+      "notes": "Eyal Yanilov is associated with IKMF's founding/history and later established KMG in 2010. Record as founder's previous organizational role/history, not automatically as a formal split or legal succession."
+    }
+  ]
+}
