@@ -1,0 +1,62 @@
+{
+  "dataset_version": "0.1.0",
+  "last_reviewed": "2026-11-30",
+  "methodology": "A country is marked only when a source documents a national Krav Maga federation/association or a country branch. Government or Olympic recognition is recorded separately. An unmarked country means not yet researched, not that no organisation exists.",
+  "countries": [
+    {
+      "country": "Finland",
+      "iso_a3": "FIN",
+      "status": "national_association",
+      "label": "Nationale federatie/koepel",
+      "organization": "Suomen Krav Maga Liitto (SKML)",
+      "recognition": "Niet vastgesteld als door de overheid erkende sportbond",
+      "description": "De statuten beschrijven SKML als nationale centrale organisatie van Krav Maga-verenigingen, met activiteiten rond sport, jeugd, training en competitie.",
+      "url": "https://kravmagafinland.com/en/skml-ry-rules/",
+      "source": "turn415141search17"
+    },
+    {
+      "country": "Monaco",
+      "iso_a3": "MCO",
+      "status": "recognized_sport_federation",
+      "label": "Erkende sportfederatie",
+      "organization": "Fédération Monégasque de Kickboxing, Krav-maga et Disciplines Associées",
+      "recognition": "Erkend door de regering en het Monégasque Olympisch Comité (volgens federatie)",
+      "description": "De federatie meldt oprichting in 2001 en ministeriële erkenning in 2011; Krav Maga valt onder haar disciplines.",
+      "url": "https://www.fmkda.mc/reconnaissance-partenariats/",
+      "source": "turn415141search14"
+    },
+    {
+      "country": "Netherlands",
+      "iso_a3": "NLD",
+      "status": "national_branch",
+      "label": "Nationale tak van internationale federatie",
+      "organization": "IKMF Nederland / Stichting Krav Maga IKMF Nederland",
+      "recognition": "Erkenning als nationale sportbond niet vastgesteld",
+      "description": "De Nederlandse organisatie presenteert zich als Nederlandse tak/vertegenwoordiging van de IKMF. Dat is niet hetzelfde als een onafhankelijk erkende nationale sportbond.",
+      "url": "https://ikmf.nl/over-ikmf.html",
+      "source": "turn415141search1"
+    },
+    {
+      "country": "United Kingdom",
+      "iso_a3": "GBR",
+      "status": "national_branch",
+      "label": "Nationale tak van internationale federatie",
+      "organization": "IKMF UK",
+      "recognition": "Erkenning als nationale sportbond niet vastgesteld",
+      "description": "De organisatie presenteert zich als de officiële Britse website/tak van de internationale IKMF.",
+      "url": "https://www.kravmaga-ikmf.co.uk/about-the-ikmf/",
+      "source": "turn415141search8"
+    },
+    {
+      "country": "Switzerland",
+      "iso_a3": "CHE",
+      "status": "national_branch",
+      "label": "Nationale tak van internationale federatie",
+      "organization": "IKMF Switzerland",
+      "recognition": "Erkenning als nationale sportbond niet vastgesteld",
+      "description": "De bron beschrijft een door de IKMF aangestelde landendirecteur voor Zwitserland.",
+      "url": "https://www.kravmaga.ch/en/about-us/krav-maga/",
+      "source": "turn415141search12"
+    }
+  ]
+}
