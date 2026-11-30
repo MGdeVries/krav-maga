@@ -1,0 +1,139 @@
+{
+  "sources": [
+    {
+      "id": "src-ikma-official",
+      "title": "About IKMA",
+      "publisher": "Israeli Krav Maga Association",
+      "type": "primary_organizational",
+      "url": "https://ikmakravmaga.com/about-our-company",
+      "supports": [
+        "IKMA founders",
+        "IKMA founding year"
+      ],
+      "limitations": "Organization's own historical account; not independent corroboration."
+    },
+    {
+      "id": "src-bukan-official",
+      "title": "Yaron Lichtenstein",
+      "publisher": "Bukan",
+      "type": "primary_organizational",
+      "url": "https://kravmaga-bukan.com/en/yaron-lichtenstein",
+      "supports": [
+        "Yaron Lichtenstein biography",
+        "Bukan history"
+      ],
+      "limitations": "Organization's own account; founding date requires exact verification."
+    },
+    {
+      "id": "src-kami-history",
+      "title": "History of Krav Maga / K.A.M.I.",
+      "publisher": "K.A.M.I.",
+      "type": "primary_organizational",
+      "url": "https://kami.org.il/en/history-of-krav-maga/",
+      "supports": [
+        "KAMI history"
+      ],
+      "limitations": "Organization's own account; date needs comparison with academic literature."
+    },
+    {
+      "id": "src-schaflechner-2021",
+      "title": "Krav Maga: History, Representation, and Globalization of a Self-Defense System from Israel",
+      "author": "Jürgen Schaflechner",
+      "publisher": "Martial Arts Studies",
+      "year": 2021,
+      "type": "academic_secondary",
+      "url": "https://orca.cardiff.ac.uk/id/eprint/143358/1/mas_0_11_2021_mas.127.pdf",
+      "supports": [
+        "IKMA establishment",
+        "Bukan split and founding",
+        "KAMI founding and split"
+      ],
+      "limitations": "Academic analysis; individual historical statements should still be cross-checked against primary records."
+    },
+    {
+      "id": "src-ikmf-history-uk",
+      "title": "About the IKMF",
+      "publisher": "IKMF UK",
+      "type": "primary_organizational_affiliate",
+      "url": "https://www.kravmaga-ikmf.co.uk/about-the-ikmf/",
+      "supports": [
+        "IKMF history",
+        "curriculum authorization",
+        "international development"
+      ],
+      "limitations": "Affiliated organization's account; gives 1996."
+    },
+    {
+      "id": "src-ikmf-netherlands",
+      "title": "De grondlegger van Krav Maga",
+      "publisher": "IKMF Nederland",
+      "type": "primary_organizational_affiliate",
+      "url": "https://www.ikmf.nl/grondlegger.html",
+      "supports": [
+        "IKMA founding year",
+        "IKMF founding year"
+      ],
+      "limitations": "Affiliated organization's account; gives 1996."
+    },
+    {
+      "id": "src-kravmaga-be",
+      "title": "History",
+      "publisher": "Krav Maga Belgium",
+      "type": "organizational_affiliate",
+      "url": "https://www.kravmaga.be/en/about/history/",
+      "supports": [
+        "IKMF chronology"
+      ],
+      "limitations": "Affiliated source gives 1994 for Eyal Yanilov's creation of IKMF; conflicts with 1995/1996 sources."
+    },
+    {
+      "id": "src-fekm-official",
+      "title": "Who are we?",
+      "publisher": "Fédération Européenne de Krav Maga",
+      "type": "primary_organizational",
+      "url": "https://www.krav-maga.net/en/federation/who-are-we/",
+      "supports": [
+        "FEKM founding year",
+        "Richard Douieb"
+      ],
+      "limitations": "Organization's own account; largest-federation claim is not independently verified."
+    },
+    {
+      "id": "src-kmw-official",
+      "title": "About Us",
+      "publisher": "Krav Maga Worldwide",
+      "type": "primary_organizational",
+      "url": "https://www.kravmaga.com/about-us/",
+      "supports": [
+        "KMW founding year",
+        "Darren Levine"
+      ],
+      "limitations": "Organization's own account."
+    },
+    {
+      "id": "src-kmg-official",
+      "title": "About KMG",
+      "publisher": "Krav Maga Global",
+      "type": "primary_organizational",
+      "url": "https://krav-maga.com/about/",
+      "supports": [
+        "KMG founding year",
+        "Eyal Yanilov",
+        "IKMF-era chronology"
+      ],
+      "limitations": "Organization's own account."
+    },
+    {
+      "id": "src-ikm-course-document",
+      "title": "Civilian KM Instructors Course",
+      "publisher": "IKM Gabi Noah International Krav Maga (document hosted by an affiliated club)",
+      "type": "organizational_document",
+      "url": "https://www.ikmkravmaga.nl/wp-content/uploads/2016/05/Civilian-KM-Instructors-course.pdf",
+      "supports": [
+        "IKM establishment year",
+        "Gabi Noah as founder"
+      ],
+      "limitations": "Hosted course document, not a directly verified official corporate record."
+    }
+  ]
+}
