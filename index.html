@@ -53,6 +53,7 @@ button{background:var(--accent);color:#18232b;border:0;border-radius:8px;padding
 <div class="card"><h3>Kwaliteit en reputatie</h3><p class="muted">Geen ranglijst. Een eventuele beoordeling vereist vooraf vastgelegde criteria en controleerbaar bewijs.</p></div></div></section>
 <section id="bronnen"><h2>Bronnen & transparantie</h2><p class="muted">Bronnen worden apart geregistreerd in JSON. Organisatie-eigen geschiedenispagina's zijn nuttig, maar worden waar mogelijk vergeleken met onafhankelijke academische publicaties en andere bronnen.</p><p><a href="https://github.com/MGdeVries/krav-maga/blob/main/sources/sources.json">Bekijk het bronnenregister op GitHub ↗</a> · <a href="https://github.com/MGdeVries/krav-maga/tree/main/data">Bekijk de ruwe onderzoeksdata ↗</a></p><p id="status" class="muted">Dataset laden…</p></section>
 </main><footer>Onderzoeksversie — correcties en bronverwijzingen zijn welkom via de GitHub-repository.</footer>
+<script src="https://cdn.jsdelivr.net/npm/d3@7"></script>
 <script>
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -67,5 +68,28 @@ $("#timeline").innerHTML=orgs.slice().sort((a,b)=>(a.founding_date?.year||9999)-
 $("#relations").innerHTML=rels.map(r=>'<article class="card"><h3>'+esc(byId[r.from]?.abbreviation||r.from)+' → '+esc(byId[r.to]?.abbreviation||r.to)+'</h3><div class="meta">'+esc(r.year||"jaar niet vastgesteld")+' · '+esc(r.type||r.relationship_type||"verband")+'</div><p class="muted">'+esc(r.notes||r.description||"Voorlopig verband; zie bronrecord.")+'</p></article>').join("")||'<p class="muted">Er zijn nog geen verbanden vastgelegd.</p>';
 $("#status").textContent="Data geladen uit de openbare repository · datasetversie "+o.dataset_version+" · laatst nagekeken "+o.last_reviewed+".";
 }catch(e){$("#status").textContent="De gegevens konden niet worden geladen. Controleer of de site vanaf de repository-root wordt gepubliceerd. ("+e.message+")";}}
-init();
+async function initMap(){
+ const status=$("#map-status"),svg=d3.select("#world-map"),tooltip=$("#map-tooltip"),details=$("#country-details");
+ try{
+ const [geo,res]=await Promise.all([
+ fetch("https://raw.githubusercontent.com/holtzy/D3-graph-gallery/master/DATA/world.geojson").then(r=>{if(!r.ok)throw Error("kaartdata "+r.status);return r.json()}),
+ fetch("data/countries/krav-maga-countries.json").then(r=>{if(!r.ok)throw Error("landendata "+r.status);return r.json()})
+ ]);
+ const entries=Object.fromEntries(res.countries.map(x=>[x.country,x]));
+ const width=960,height=500,projection=d3.geoNaturalEarth1().fitExtent([[8,8],[width-8,height-8]],geo),path=d3.geoPath(projection);
+ svg.attr("viewBox",`0 0 ${width} ${height}`);
+ svg.append("path").datum({type:"Sphere"}).attr("class","sphere").attr("d",path);
+ svg.append("path").datum(d3.geoGraticule10()).attr("class","graticule").attr("d",path);
+ svg.selectAll("path.country").data(geo.features).join("path")
+ .attr("class",d=>"country "+(entries[d.properties.name]?"has-data ":"")+(entries[d.properties.name]?.status||""))
+ .attr("d",path).attr("tabindex",d=>entries[d.properties.name]?"0":null)
+ .attr("role",d=>entries[d.properties.name]?"button":null)
+ .attr("aria-label",d=>entries[d.properties.name]?`${d.properties.name}: ${entries[d.properties.name].label}`:d.properties.name)
+ .on("pointerenter",(event,d)=>{const x=entries[d.properties.name];tooltip.textContent=x?`${d.properties.name}: ${x.label} — ${x.organization}. Klik voor details.`:`${d.properties.name}: nog geen landgegevens opgenomen.`;})
+ .on("focus",(event,d)=>{const x=entries[d.properties.name];tooltip.textContent=x?`${d.properties.name}: ${x.label} — ${x.organization}. Druk Enter om details te openen.`:`${d.properties.name}: nog geen landgegevens opgenomen.`;})
+ .on("click keydown",(event,d)=>{if(event.type==="keydown"&&!["Enter"," "].includes(event.key))return;if(event.type==="keydown")event.preventDefault();const x=entries[d.properties.name];if(!x)return;details.innerHTML=`<article class="card"><h3>${esc(d.properties.name)} — ${esc(x.organization)}</h3><span class="tag">${esc(x.label)}</span><p class="muted">${esc(x.description)}</p><p><strong>Status erkenning:</strong> ${esc(x.recognition)}</p><a href="${esc(x.url)}" target="_blank" rel="noopener">Open organisatie / bron ↗</a></article>`;});
+ status.textContent=`${res.countries.length} landen met een gedocumenteerde organisatie of landentak. Dataset laatst nagekeken: ${res.last_reviewed}. Niet-ingekleurde landen zijn nog niet onderzocht.`;
+ }catch(e){status.textContent="De wereldkaart kon niet worden geladen: "+e.message;}
+}
+init();initMap();
 </script></body></html>
