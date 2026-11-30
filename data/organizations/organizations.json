@@ -1,0 +1,194 @@
+{
+  "dataset_version": "0.1.0",
+  "last_reviewed": "2026-11-30",
+  "note": "Provisional research records. Dates and relationships are attributed to sources; they are not all independently established.",
+  "organizations": [
+    {
+      "id": "ikma",
+      "name": "Israeli Krav Maga Association",
+      "abbreviation": "IKMA",
+      "country_of_origin": "Israel",
+      "founding_date": {
+        "year": 1978,
+        "precision": "year",
+        "status": "reported",
+        "alternatives": [
+          1977
+        ]
+      },
+      "founders": [
+        "Imi Lichtenfeld",
+        "Haim Gidon"
+      ],
+      "status": "active_status_to_verify",
+      "sources": [
+        "src-ikma-official",
+        "src-schaflechner-2021",
+        "src-ikmf-netherlands"
+      ],
+      "confidence": "medium",
+      "notes": "IKMA's own history identifies Imi Lichtenfeld and Haim Gidon as founders and gives 1978. Academic literature describes 1978 as the establishment year, while another published book preview gives 1977 as official recognition/creation. Founding and official recognition may be distinct events."
+    },
+    {
+      "id": "bukan",
+      "name": "Bukan School of Krav Maga",
+      "abbreviation": "Bukan",
+      "country_of_origin": "Israel",
+      "founding_date": {
+        "year": 1984,
+        "precision": "year",
+        "status": "reported_by_academic_source",
+        "alternatives": []
+      },
+      "founders": [
+        "Yaron Lichtenstein"
+      ],
+      "status": "active_status_to_verify",
+      "sources": [
+        "src-schaflechner-2021",
+        "src-bukan-official"
+      ],
+      "confidence": "medium",
+      "notes": "A 2021 academic article describes Bukan as founded by Yaron Lichtenstein in 1984 after leaving IKMA. The organization's own historical account should be checked for its exact founding date and wording before treating this date as settled."
+    },
+    {
+      "id": "kami",
+      "name": "Krav Magen Israeli",
+      "abbreviation": "KAMI",
+      "country_of_origin": "Israel",
+      "founding_date": {
+        "year": 1987,
+        "precision": "year",
+        "status": "reported_by_academic_source",
+        "alternatives": [
+          1989
+        ]
+      },
+      "founders": [
+        "Eli Avikzar"
+      ],
+      "status": "historical_status_to_verify",
+      "sources": [
+        "src-schaflechner-2021",
+        "src-kami-history"
+      ],
+      "confidence": "medium",
+      "notes": "Academic literature gives 1987 and describes a curriculum disagreement with Imi Lichtenfeld. KAMI's own website/history must be consulted to resolve date differences and current organizational status."
+    },
+    {
+      "id": "ikmf",
+      "name": "International Krav Maga Federation",
+      "abbreviation": "IKMF",
+      "country_of_origin": "Israel",
+      "founding_date": {
+        "year": 1995,
+        "precision": "year",
+        "status": "disputed_or_variant",
+        "alternatives": [
+          1996
+        ]
+      },
+      "founders": [
+        "Avi Moyal",
+        "Eyal Yanilov",
+        "Gabi Noah",
+        "Eli Ben-Ami"
+      ],
+      "status": "active_status_to_verify",
+      "sources": [
+        "src-ikmf-history-uk",
+        "src-ikmf-netherlands",
+        "src-schaflechner-2021",
+        "src-kravmaga-be"
+      ],
+      "confidence": "medium",
+      "notes": "Sources differ: some give early or December 1995, others 1996. Do not silently normalize this to a single date. The exact founding/legal-registration/operational-start milestones need separate investigation."
+    },
+    {
+      "id": "f ekm",
+      "name": "Fédération Européenne de Krav Maga",
+      "abbreviation": "FEKM",
+      "country_of_origin": "France",
+      "founding_date": {
+        "year": 1997,
+        "precision": "year",
+        "status": "reported_by_organization",
+        "alternatives": []
+      },
+      "founders": [
+        "Richard Douieb"
+      ],
+      "status": "active_status_to_verify",
+      "sources": [
+        "src-fekm-official",
+        "src-schaflechner-2021"
+      ],
+      "confidence": "medium",
+      "notes": "The federation's own history states that Richard Douieb founded FEKM in 1997. Its claim to be the largest federation is an attributed organizational claim and is not independently established here."
+    },
+    {
+      "id": "kmw",
+      "name": "Krav Maga Worldwide",
+      "abbreviation": "KMW",
+      "country_of_origin": "United States",
+      "founding_date": {
+        "year": 1998,
+        "precision": "year",
+        "status": "reported_by_organization",
+        "alternatives": []
+      },
+      "founders": [
+        "Darren Levine"
+      ],
+      "status": "active_status_to_verify",
+      "sources": [
+        "src-kmw-official"
+      ],
+      "confidence": "medium_high",
+      "notes": "KMW's official history gives 1998 and identifies Darren Levine as founder. Verify independently if using this as a definitive historical date."
+    },
+    {
+      "id": "kmg",
+      "name": "Krav Maga Global",
+      "abbreviation": "KMG",
+      "country_of_origin": "Israel",
+      "founding_date": {
+        "year": 2010,
+        "precision": "year",
+        "status": "reported_by_organization",
+        "alternatives": []
+      },
+      "founders": [
+        "Eyal Yanilov"
+      ],
+      "status": "active_status_to_verify",
+      "sources": [
+        "src-kmg-official",
+        "src-schaflechner-2021"
+      ],
+      "confidence": "medium_high",
+      "notes": "KMG's official history gives 2010 and describes Eyal Yanilov and his team establishing the organization. KMG's relationship to IKMF should be represented as a documented leadership/organizational history, not assumed to be a legal successor without further evidence."
+    },
+    {
+      "id": "ikm-gabi-noah",
+      "name": "International Krav Maga (Gabi Noah)",
+      "abbreviation": "IKM",
+      "country_of_origin": "Israel",
+      "founding_date": {
+        "year": 2009,
+        "precision": "year",
+        "status": "reported_by_organization_affiliated_document",
+        "alternatives": []
+      },
+      "founders": [
+        "Gabi Noah"
+      ],
+      "status": "active_status_to_verify",
+      "sources": [
+        "src-ikm-course-document"
+      ],
+      "confidence": "low_medium",
+      "notes": "A course document hosted by a club affiliated with IKM states that IKM was established in 2009 by Gabi Noah. This is not yet corroborated by an official IKM history page."
+    }
+  ]
+}
