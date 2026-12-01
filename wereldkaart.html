@@ -14,7 +14,7 @@ const norm=s=>String(s||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLo
 async function init(){const status=document.querySelector("#map-status"),svg=d3.select("#world-map"),panel=document.querySelector("#country-panel");
 try{const [geo,cdata,odata,sdata]=await Promise.all([
  fetch("https://raw.githubusercontent.com/holtzy/D3-graph-gallery/master/DATA/world.geojson").then(r=>{if(!r.ok)throw Error("kaartdata "+r.status);return r.json()}),
- fetch("data/countries/krav-maga-countries.json").then(r=>r.json()),
+ fetch("data/countries/country-presence.json").then(r=>r.json()),
  fetch("data/organizations/organizations.json").then(r=>r.json()),
  fetch("data/schools/schools.json").then(r=>r.json())
 ]);
