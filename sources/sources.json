@@ -134,6 +134,91 @@
         "Gabi Noah as founder"
       ],
       "limitations": "Hosted course document, not a directly verified official corporate record."
+    },
+    {
+      "id": "src-kmaa-history",
+      "title": "Krav Maga history",
+      "publisher": "Krav Maga Greece",
+      "type": "secondary_organizational_history",
+      "url": "https://www.kravmaga.gr/en/krav-maga/krav-maga-history.html",
+      "supports": [
+        "KMAA history",
+        "Darren Levine and Joel Bernstein",
+        "KMW Enterprises historical milestone"
+      ],
+      "limitations": "Secondary historical account, not a corporate filing; the early-1980s KMAA date and the precise KMAA/KMW institutional continuity need corroboration."
+    },
+    {
+      "id": "src-darren-levine",
+      "title": "Darren Levine",
+      "publisher": "Krav Maga Worldwide",
+      "type": "primary_organizational_biography",
+      "url": "https://www.kravmaga.com/darren-levine",
+      "supports": [
+        "Darren Levine biography",
+        "KMAA founding role",
+        "KMW founding role"
+      ],
+      "limitations": "Organizational biography; does not by itself establish the exact KMAA founding year."
+    },
+    {
+      "id": "src-kmsaf-history",
+      "title": "History of Krav Maga",
+      "publisher": "Romanian Krav Maga",
+      "type": "secondary_history",
+      "url": "https://krav-maga.ro/en/history-of-krav-maga",
+      "supports": [
+        "KMSA/South American federation historical lead",
+        "Kobi Lichtenstein"
+      ],
+      "limitations": "Secondary source; exact organizational name, year and formal parent relationship require primary-source verification."
+    },
+    {
+      "id": "src-haim-zut-history",
+      "title": "History of Krav Maga",
+      "publisher": "Urban Krav Maga",
+      "type": "secondary_history",
+      "url": "https://www.urbankravmaga.com/",
+      "supports": [
+        "Haim Zut / AKMI-Kapap historical lead"
+      ],
+      "limitations": "Secondary overview; exact founding date and formal organizational identity are not independently established."
+    },
+    {
+      "id": "src-fkmds-official",
+      "title": "The Federation",
+      "publisher": "Fédération Krav Maga Defense System",
+      "type": "primary_organizational",
+      "url": "https://kravmaga-fkmds.com/en/federation",
+      "supports": [
+        "FKMDS founding year",
+        "Founders",
+        "Formation by instructors from several federations"
+      ],
+      "limitations": "Organization's own account; does not name one parent federation or establish a formal split."
+    },
+    {
+      "id": "src-kravmaga-alliance",
+      "title": "About Krav Maga Alliance",
+      "publisher": "Krav Maga Alliance",
+      "type": "primary_organizational",
+      "url": "https://www.kravmagaalliance.com/about/",
+      "supports": [
+        "John Whitman as founder",
+        "Krav Maga Alliance identity"
+      ],
+      "limitations": "The page does not provide a founding year; Whitman's former KMW role does not establish a formal split."
+    },
+    {
+      "id": "src-akmd-history",
+      "title": "History of Krav Maga",
+      "publisher": "AKMD",
+      "type": "secondary_organizational_history",
+      "url": "https://www.akmd.si/en/history-of-krav-maga/",
+      "supports": [
+        "FEKM-France 2011 reorganization/departure from FFKDA framework"
+      ],
+      "limitations": "Secondary organizational history; this is not the founding of FEKM in 1997."
     }
   ]
 }
