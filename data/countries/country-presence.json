@@ -1,0 +1,108 @@
+{
+  "dataset_version": "0.1.0",
+  "last_reviewed": "2026-12-01",
+  "methodology": "Country records capture documented national federations and national branches. Organization country_of_origin is separately used as historical origin and does not prove that the organization is currently active in that country. School records are maintained independently in data/schools/schools.json.",
+  "countries": [
+    {
+      "country": "Israel",
+      "iso_a3": "ISR",
+      "status": "origin_country",
+      "organizations": []
+    },
+    {
+      "country": "United States",
+      "iso_a3": "USA",
+      "status": "origin_country",
+      "organizations": []
+    },
+    {
+      "country": "France",
+      "iso_a3": "FRA",
+      "status": "origin_country",
+      "organizations": []
+    },
+    {
+      "country": "Brazil",
+      "iso_a3": "BRA",
+      "status": "origin_country",
+      "organizations": []
+    },
+    {
+      "country": "Finland",
+      "iso_a3": "FIN",
+      "status": "national_association",
+      "organizations": [
+        {
+          "name": "Suomen Krav Maga Liitto (SKML)",
+          "category": "Nationale koepel / vereniging",
+          "description": "De statuten beschrijven SKML als nationale centrale organisatie van Krav Maga-verenigingen.",
+          "url": "https://kravmagafinland.com/en/skml-ry-rules/"
+        }
+      ]
+    },
+    {
+      "country": "Monaco",
+      "iso_a3": "MCO",
+      "status": "recognized_sport_federation",
+      "organizations": [
+        {
+          "name": "Fédération Monégasque de Kickboxing, Krav-maga et Disciplines Associées",
+          "category": "Erkende sportfederatie",
+          "description": "De federatie meldt oprichting in 2001 en ministeriële erkenning in 2011; Krav Maga valt onder haar disciplines.",
+          "url": "https://www.fmkda.mc/reconnaissance-partenariats/"
+        }
+      ]
+    },
+    {
+      "country": "Netherlands",
+      "iso_a3": "NLD",
+      "status": "national_branch",
+      "organizations": [
+        {
+          "name": "IKMF Nederland / Stichting Krav Maga IKMF Nederland",
+          "category": "Nationale tak van internationale federatie",
+          "description": "Nederlandse vertegenwoordiging van IKMF; zelfstandige nationale sportbondstatus niet vastgesteld.",
+          "url": "https://ikmf.nl/over-ikmf.html"
+        }
+      ]
+    },
+    {
+      "country": "United Kingdom",
+      "iso_a3": "GBR",
+      "status": "national_branch",
+      "organizations": [
+        {
+          "name": "IKMF UK",
+          "category": "Nationale tak van internationale federatie",
+          "description": "Britse nationale vertegenwoordiging van IKMF.",
+          "url": "https://www.kravmaga-ikmf.co.uk/about-the-ikmf/"
+        }
+      ]
+    },
+    {
+      "country": "Switzerland",
+      "iso_a3": "CHE",
+      "status": "national_branch",
+      "organizations": [
+        {
+          "name": "IKMF Switzerland",
+          "category": "Nationale tak van internationale federatie",
+          "description": "De bron beschrijft een door IKMF aangestelde landendirecteur voor Zwitserland.",
+          "url": "https://www.kravmaga.ch/en/about-us/krav-maga/"
+        }
+      ]
+    },
+    {
+      "country": "Mali",
+      "iso_a3": "MLI",
+      "status": "national_organization_reported",
+      "organizations": [
+        {
+          "name": "Association Malienne de Krav Maga et disciplines associées (AMAKRAV)",
+          "category": "Nationale vereniging (historisch gemeld)",
+          "description": "In bronnen wordt een oprichting in 2017 genoemd; actuele status en relatie tot latere federatiestructuur nog te verifiëren."
+        }
+      ]
+    }
+  ]
+}
