@@ -1,0 +1,26 @@
+{
+  "dataset_version": "0.1.0",
+  "last_reviewed": "2026-12-01",
+  "methodology": "Alleen afzonderlijke, publiek verifieerbare Krav Maga-scholen en clubs opnemen. Een bondslidmaatschap mag niet worden verondersteld op basis van een techniek/lerarenlijn. Scholen zonder bondsaansluiting opnemen met affiliations: [] en affiliation_status: independent of unknown.",
+  "schema_example": {
+    "id": "school-country-city-name",
+    "name": "Naam van sportschool",
+    "country": "Country name",
+    "country_code": "ISO-3166-1 alpha-3",
+    "city": "Plaats",
+    "region": "Regio indien relevant",
+    "address": "Publiek trainingsadres indien beschikbaar",
+    "website": "https://...",
+    "affiliations": [
+      "organization-id"
+    ],
+    "affiliation_status": "affiliated | independent | unknown",
+    "sources": [
+      "source-id"
+    ],
+    "status": "active | closed | unverified",
+    "last_verified": "YYYY-MM-DD",
+    "notes": "Brongebaseerde toelichting"
+  },
+  "schools": []
+}
