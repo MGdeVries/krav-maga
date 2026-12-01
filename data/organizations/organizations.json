@@ -1,6 +1,6 @@
 {
-  "dataset_version": "0.1.0",
-  "last_reviewed": "2026-11-30",
+  "dataset_version": "0.2.0",
+  "last_reviewed": "2026-12-01",
   "note": "Provisional research records. Dates and relationships are attributed to sources; they are not all independently established.",
   "organizations": [
     {
@@ -189,6 +189,118 @@
       ],
       "confidence": "low_medium",
       "notes": "A course document hosted by a club affiliated with IKM states that IKM was established in 2009 by Gabi Noah. This is not yet corroborated by an official IKM history page."
+    },
+    {
+      "id": "kmaa",
+      "name": "Krav Maga Association of America",
+      "abbreviation": "KMAA",
+      "country_of_origin": "United States",
+      "founding_date": {
+        "year": 1981,
+        "precision": "approximate",
+        "status": "reported_in_secondary_history",
+        "alternatives": [
+          1982
+        ]
+      },
+      "founders": [
+        "Darren Levine",
+        "Joel Bernstein",
+        "other Los Angeles instructors"
+      ],
+      "status": "historical_organization_identity_to_verify",
+      "sources": [
+        "src-kmaa-history",
+        "src-darren-levine"
+      ],
+      "confidence": "low_medium",
+      "notes": "Historische bronnen beschrijven KMAA als een Amerikaanse organisatie die op verzoek van Imi Lichtenfeld door Darren Levine, Joel Bernstein en anderen werd opgezet. Het precieze oprichtingsjaar en de formele verhouding tot latere KMW-entiteiten zijn nog niet onafhankelijk vastgesteld."
+    },
+    {
+      "id": "kmsaf",
+      "name": "South American Federation of Krav Maga / KMSA",
+      "abbreviation": "KMSA",
+      "country_of_origin": "Brazil",
+      "founding_date": {
+        "year": 1990,
+        "precision": "approximate",
+        "status": "reported_by_secondary_source",
+        "alternatives": []
+      },
+      "founders": [
+        "Kobi Lichtenstein"
+      ],
+      "status": "active_status_to_verify",
+      "sources": [
+        "src-kmsaf-history"
+      ],
+      "confidence": "low",
+      "notes": "Circa 1990 wordt in secundaire overzichten genoemd. De precieze formele naam, oprichtingsdatum en eventuele organisatorische afsplitsing zijn nog niet met een primaire bron vastgesteld; de relatie met Imi is een leraren-/technische lijn, geen bewezen organisatorische afsplitsing."
+    },
+    {
+      "id": "haim-zut",
+      "name": "Haim Zut Krav Maga / Association of Krav Maga International–Kapap",
+      "abbreviation": "HZKM / AKMI-Kapap",
+      "country_of_origin": "Israel",
+      "founding_date": {
+        "year": 1993,
+        "precision": "approximate",
+        "status": "reported_by_secondary_source",
+        "alternatives": []
+      },
+      "founders": [
+        "Haim Zut"
+      ],
+      "status": "active_status_to_verify",
+      "sources": [
+        "src-haim-zut-history"
+      ],
+      "confidence": "low",
+      "notes": "Een secundair historisch overzicht noemt circa 1993. De formele naam, precieze oprichtingsdatum en eventuele organisatorische afsplitsing zijn onvoldoende bevestigd."
+    },
+    {
+      "id": "fkmds",
+      "name": "Fédération Krav Maga Defense System",
+      "abbreviation": "FKMDS / KMDS",
+      "country_of_origin": "France",
+      "founding_date": {
+        "year": 2007,
+        "precision": "year",
+        "status": "reported_by_organization",
+        "alternatives": []
+      },
+      "founders": [
+        "Thierry Sirvent",
+        "Florian Lucas",
+        "Olivier Guénégan"
+      ],
+      "status": "active_status_to_verify",
+      "sources": [
+        "src-fkmds-official"
+      ],
+      "confidence": "medium",
+      "notes": "De organisatie meldt dat zij in 2007 is opgericht door instructeurs uit verschillende federaties. Er is geen enkele ouderorganisatie als formele bron van afsplitsing vastgesteld."
+    },
+    {
+      "id": "kma",
+      "name": "Krav Maga Alliance",
+      "abbreviation": "KMA",
+      "country_of_origin": "United States",
+      "founding_date": {
+        "year": null,
+        "precision": "unknown",
+        "status": "not_established",
+        "alternatives": []
+      },
+      "founders": [
+        "John Whitman"
+      ],
+      "status": "active_status_to_verify",
+      "sources": [
+        "src-kravmaga-alliance"
+      ],
+      "confidence": "low_medium",
+      "notes": "De eigen website noemt John Whitman als oprichter. Een oprichtingsjaar is op de geraadpleegde pagina niet vermeld. Whitman was eerder president van KMW; dat bewijst op zichzelf geen formele afsplitsing."
     }
   ]
 }
