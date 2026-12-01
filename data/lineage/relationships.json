@@ -1,5 +1,5 @@
 {
-  "dataset_version": "0.1.0",
+  "dataset_version": "0.2.0",
   "relationships": [
     {
       "id": "rel-ikma-bukan",
@@ -55,6 +55,86 @@
         "src-schaflechner-2021"
       ],
       "notes": "Eyal Yanilov is associated with IKMF's founding/history and later established KMG in 2010. Record as founder's previous organizational role/history, not automatically as a formal split or legal succession."
+    },
+    {
+      "id": "rel-kmaa-kmw",
+      "from": "kmaa",
+      "to": "kmw",
+      "type": "historical_development_or_continuity_not_formal_split",
+      "year": 1998,
+      "confidence": "low_medium",
+      "status": "reported_historical_connection",
+      "sources": [
+        "src-kmaa-history",
+        "src-kmw-official",
+        "src-darren-levine"
+      ],
+      "notes": "KMW is historically associated with Darren Levine and the earlier KMAA milieu. KMW itself gives 1998 as its establishment year; another history describes KMW Enterprises as formed in January 1999. This is best presented as organizational development/continuity, not a proven formal split."
+    },
+    {
+      "id": "rel-fekm-france-ffkda",
+      "from": "fekm",
+      "to": "fekm-france-sector",
+      "type": "reorganization_and_departure_from_national_federation_structure",
+      "year": 2011,
+      "confidence": "low_medium",
+      "status": "reported_by_secondary_organizational_history",
+      "sources": [
+        "src-akmd-history"
+      ],
+      "notes": "A historical account says Richard Douieb and most FEKM club leaders in France left the FFKDA framework in 2011 and created/reorganized the FEKM-France sector. This is not the founding of FEKM itself (founded 1997), and should not be confused with a split from IKMA or IKMF."
+    },
+    {
+      "id": "rel-kmsaf-lineage",
+      "from": "ikma",
+      "to": "kmsaf",
+      "type": "teacher_lineage_not_proven_organizational_split",
+      "year": 1990,
+      "confidence": "low",
+      "status": "secondary_source_only",
+      "sources": [
+        "src-kmsaf-history"
+      ],
+      "notes": "Kobi Lichtenstein is associated with Imi Lichtenfeld's teaching lineage. The available secondary source does not establish a formal organizational departure from IKMA; do not draw this as a confirmed split."
+    },
+    {
+      "id": "rel-haim-zut-lineage",
+      "from": "ikma",
+      "to": "haim-zut",
+      "type": "teacher_lineage_not_proven_organizational_split",
+      "year": 1993,
+      "confidence": "low",
+      "status": "secondary_source_only",
+      "sources": [
+        "src-haim-zut-history"
+      ],
+      "notes": "Haim Zut is part of the early Israeli Krav Maga teaching history. The circa-1993 organizational date is secondary-source reporting; a formal split from IKMA is not established."
+    },
+    {
+      "id": "rel-fkmds-independent",
+      "from": "multiple_federations",
+      "to": "fkmds",
+      "type": "founded_by_instructors_from_multiple_organizations",
+      "year": 2007,
+      "confidence": "medium",
+      "status": "reported_by_organization",
+      "sources": [
+        "src-fkmds-official"
+      ],
+      "notes": "FKMDS says its founders were instructors from different federations. The source does not identify one parent federation, so this should not be represented as a split from a single organization."
+    },
+    {
+      "id": "rel-kmw-alliance",
+      "from": "kmw",
+      "to": "kma",
+      "type": "founder_previous_leadership_affiliation",
+      "year": null,
+      "confidence": "low",
+      "status": "reported_by_organization",
+      "sources": [
+        "src-kravmaga-alliance"
+      ],
+      "notes": "Krav Maga Alliance identifies John Whitman as founder; he previously served as KMW president. The source does not establish a founding year or a formal split from KMW."
     }
   ]
 }
